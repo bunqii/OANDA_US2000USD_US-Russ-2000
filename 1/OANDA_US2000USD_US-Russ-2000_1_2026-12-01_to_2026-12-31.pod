@@ -1,0 +1,65 @@
+{
+  "pod_version": "4.0",
+  "instrument": "US2000_USD",
+  "granularity": "M1",
+  "chunk_start": "2026-12-01",
+  "chunk_end": "2026-12-31",
+  "parquet_file": "OANDA_US2000USD_US-Russ-2000_1_2026-12-01_to_2026-12-31.parquet",
+  "data_file": "OANDA_US2000USD_US-Russ-2000_1_2026-12-01_to_2026-12-31.parquet",
+  "row_count": 947,
+  "first_candle": {
+    "time": 1796083200,
+    "Time": "2026-12-01T00:00:00.000000000Z",
+    "open": 2756.052,
+    "high": 2756.152,
+    "low": 2754.802,
+    "close": 2754.852,
+    "volume": 181
+  },
+  "last_candle": {
+    "time": 1796139960,
+    "Time": "2026-12-01T15:46:00.000000000Z",
+    "open": 2763.152,
+    "high": 2764.502,
+    "low": 2763.102,
+    "close": 2764.152,
+    "volume": 597
+  },
+  "csv_file": "OANDA_US2000USD_US-Russ-2000_1_2026-12-01_to_2026-12-31.parquet",
+  "csv_row_count": 947,
+  "csv_first_candle": {
+    "time": 1796083200,
+    "Time": "2026-12-01T00:00:00.000000000Z",
+    "open": 2756.052,
+    "high": 2756.152,
+    "low": 2754.802,
+    "close": 2754.852,
+    "volume": 181
+  },
+  "csv_last_candle": {
+    "time": 1796139960,
+    "Time": "2026-12-01T15:46:00.000000000Z",
+    "open": 2763.152,
+    "high": 2764.502,
+    "low": 2763.102,
+    "close": 2764.152,
+    "volume": 597
+  },
+  "status": "VERIFIED_PARTIAL",
+  "verified_at": "2026-12-01T15:47:22.000000000Z",
+  "generated_at": "2026-12-01T15:47:22.000000000Z",
+  "download_request": {
+    "total_api_blocks_in_run": 1,
+    "chunk_api_blocks": 1,
+    "chunk_permanent_errors": 0,
+    "permanent_error_details": [],
+    "all_block_outcomes": [
+      {
+        "from": "2026-12-01T00:00:00Z",
+        "to": "2026-12-01T15:47:00Z",
+        "code": 200,
+        "msg": "OK"
+      }
+    ]
+  }
+}
